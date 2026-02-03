@@ -1,0 +1,18 @@
+{
+  "name": "gesture-translator",
+  "version": "1.0.0",
+  "description": "Real-time gesture translator using Hand Detection",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": ["gesture", "translation", "tensorflow", "realtime"],
+  "author": "victorMorenoInge",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

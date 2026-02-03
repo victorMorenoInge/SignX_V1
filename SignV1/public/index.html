@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traductor de Gestos en Tiempo Real</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤟 Traductor de Gestos</h1>
+      <p class="subtitle">Traducción en Tiempo Real usando IA</p>
+    </header>
+
+    <div class="main-content">
+      <!-- Sección de Video -->
+      <div class="video-section">
+        <div class="camera-container">
+          <video id="video" autoplay playsinline></video>
+          <canvas id="canvas" style="display: none;"></canvas>
+          <div class="overlay" id="overlay"></div>
+        </div>
+        <div class="controls">
+          <button id="startBtn" class="btn btn-primary">Iniciar Cámara</button>
+          <button id="stopBtn" class="btn btn-danger" disabled>Detener</button>
+          <button id="clearBtn" class="btn btn-secondary">Limpiar Historial</button>
+        </div>
+      </div>
+
+      <!-- Sección de Resultados -->
+      <div class="results-section">
+        <div class="detection-info">
+          <h2>Detección Actual</h2>
+          <div id="gestureBox" class="gesture-box">
+            <p id="currentGesture">Esperando gestos...</p>
+            <p id="confidence" class="confidence"></p>
+          </div>
+        </div>
+
+        <div class="history-info">
+          <h2>Historial de Traducciones</h2>
+          <div id="historyBox" class="history-box">
+            <p class="empty-state">Sin traducciones aún</p>
+          </div>
+        </div>
+
+        <div class="stats-info">
+          <h2>Estadísticas</h2>
+          <div class="stats">
+            <div class="stat-item">
+              <span>FPS:</span>
+              <span id="fps">0</span>
+            </div>
+            <div class="stat-item">
+              <span>Gestos Detectados:</span>
+              <span id="gestureCount">0</span>
+            </div>
+            <div class="stat-item">
+              <span>Precisión Promedio:</span>
+              <span id="avgAccuracy">0%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts de la aplicación -->
+  <script src="js/gestureRecognition.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
